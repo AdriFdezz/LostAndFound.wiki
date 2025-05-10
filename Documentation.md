@@ -150,7 +150,7 @@ If you want to test the app on your PC, you can use free Android emulators such 
 ----
 
 ## Contributing
-Contributions are welcome! If you find a bug, want to improve the application, or suggest new features, please feel free to contribute. Make sure to check out the [CONTRIBUTING.md](CONTRIBUTING.md) file for guidelines.
+Contributions are welcome! If you find a bug, want to improve the application, or suggest new features, please feel free to contribute. Make sure to check out the [CONTRIBUTING.md](./CONTRIBUTING.md) file for guidelines.
 
 ----
 
