@@ -150,15 +150,17 @@ If you want to test the app on your PC, you can use free Android emulators such 
 ----
 
 ## Contributing
-Contributions are welcome! If you find a bug, want to improve the application, or suggest new features, please feel free to contribute. Make sure to check out the [CONTRIBUTING.md](./CONTRIBUTING.md) file for guidelines.
+Contributions are welcome! If you find a bug, want to improve the application, or suggest new features, please feel free to contribute. Make sure to check out the [CONTRIBUTING.md](https://github.com/AdriFdezz/LostAndFound/blob/main/CONTRIBUTING.md) file for guidelines.
 
 ----
 
 ## License
-Lost and Found is licensed under the MIT License. You can freely use, modify, and distribute the code for both commercial and non-commercial purposes.
+Lost and Found is licensed under the [MIT License](https://github.com/DavidLMS/aphra/blob/main/LICENSE). You can freely use, modify, and distribute the code for both commercial and non-commercial purposes.
 
 ----
 
 ## References
-- Firebase Authentication documentation: https://firebase.google.com/docs/auth
-- Firebase Firestore documentation: https://firebase.google.com/docs/firestore
+- Lost And Found: A platform for lost pets, by AdriFdezz (2025).
+- Firebase Documentation: [https://firebase.google.com/docs](https://firebase.google.com/docs)
+- Android Documentation: [https://developer.android.com/docs](https://developer.android.com/docs)
+- ChatGPT Code Assistance: [https://openai.com/chatgpt](https://openai.com/chatgpt)
