@@ -1,4 +1,4 @@
-# Technical Documentation for Lost and Found
+# About the project (How it works)
 
 ## Overview
 **Lost and Found** is an Android application designed to help users report and find lost pets. It provides a platform for users to create reports of lost pets and for other users to offer sightings of these pets. The application includes functionalities for account creation, authentication, viewing posts, adding new posts, and managing user profiles.
