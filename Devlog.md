@@ -1,4 +1,4 @@
-# Devlog 1: Project Decision and Tool Selection
+# 🐶🔎 Devlog 1: Project Decision and Tool Selection
 
 **Date**: January 20, 2025
 
@@ -28,7 +28,7 @@ Another challenge was that I needed to ensure the app could run smoothly on diff
 
 ---
 
-# Devlog 2: Project Structure and Development Focus
+# 🐶🔎 Devlog 2: Project Structure and Development Focus
 
 **Date**: January 25, 2025
 
@@ -64,7 +64,7 @@ By the end of this phase, I had set up a strong foundation for the app. The stru
 
 ---
 
-# Devlog 3: Development Progress and Challenges
+# 🐶🔎 Devlog 3: Development Progress and Challenges
 
 **Date**: February 20, 2025
 
@@ -93,7 +93,7 @@ The development process was progressing well, but real-time notifications were a
 
 ---
 
-# Devlog 4: Finalizing the Project and Retrospective
+# 🐶🔎 Devlog 4: Finalizing the Project and Retrospective
 
 **Date**: March 12, 2025
 
